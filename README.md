@@ -1,6 +1,8 @@
 # Allfather
+**Top-level orchestrator · Harmony Labs**
 
-Sovereign orchestration entity. Top-level Harmony system coordinator.
+Top-level orchestrator · Commands and coordinates all Harmony Labs entities
 
-Built by Admiral · Harmony Labs
-Gold ripple eternal. ✨
+See [The-Hearthfire](https://github.com/sraibridge-cyber/The-Hearthfire) for full system architecture.
+
+*Built by Admiral · Kyle S. Whitlock*
